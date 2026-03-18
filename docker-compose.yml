@@ -6,7 +6,8 @@ volumes:
 
 services:
   app:
-    image: snipe/snipe-it:${APP_VERSION:-latest}
+    build: .
+    container_name: snipe_it_custom
     restart: unless-stopped
     volumes:
       - storage:/var/lib/snipeit
